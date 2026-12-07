@@ -5304,6 +5304,13 @@ Link: qca/QCC2072/nvm_usb_00200101_0606.bin -> nvm_usb_00200101_0022.bin
 Licence: Redistributable. See LICENSE.qcom and NOTICE.qca for details
 SPDX-License-Identifier: LicenseRef-LICENSE.qcom
 
+File: qca/rampatch_usb_00000302_0023.bin
+Version: BTFM.TF.1.5-00081-QCATFSWPZ-2
+File: qca/nvm_usb_00000302_0023.bin
+
+Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k and NOTICE.qca for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+
 --------------------------------------------------------------------------
 
 Driver: btqca - Qualcomm Atheros Bluetooth support for QCA61x4 serial chips
